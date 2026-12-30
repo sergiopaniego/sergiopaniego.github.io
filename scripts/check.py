@@ -14,7 +14,7 @@ DIST = Path(__file__).resolve().parent.parent / "dist"
 BANNED = {"\u00b7": "middle dot"}
 UA = {"User-Agent": "Mozilla/5.0 (personal-site link check)"}
 # Sites that refuse automated requests; checked by hand.
-SKIP = ("sergiopaniego.github.io", "linkedin.com", "x.com/", "scholar.google.com", "sciencedirect.com", "hindawi.com",
+SKIP = ("sergiopaniego.com", "sergiopaniego.github.io", "linkedin.com", "x.com/", "scholar.google.com", "sciencedirect.com", "hindawi.com",
         "doi.org", "ieeexplore", "link.springer.com", "mdpi.com")
 
 
@@ -53,7 +53,7 @@ def main(offline):
             if url.startswith("/"):
                 if not internal_ok(url):
                     problems.append(f"{rel}: broken internal link {url}")
-            elif url.startswith("http") and "sergiopaniego.github.io" not in url:
+            elif url.startswith("http") and "sergiopaniego.com" not in url and "sergiopaniego.github.io" not in url:
                 external.setdefault(url.replace("&amp;", "&"), rel)
 
     if not offline:

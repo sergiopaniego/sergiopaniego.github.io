@@ -4,7 +4,7 @@
 
 [site]
 name = "Sergio Paniego"
-url = "https://sergiopaniego.github.io"
+url = "https://sergiopaniego.com"
 email = "sergiopaniegoblanco@gmail.com"
 work_email = "sergio.paniego@huggingface.co"
 description = "Machine Learning Engineer at Hugging Face, working on post-training with TRL and OpenEnv."
@@ -294,7 +294,7 @@ topics = ["vision"]
 group = "Demos"
 title = "Brink"
 image = "/static/projects/brink.jpg"
-url = "https://sergiopaniego.github.io/brink/"
+url = "https://sergiopaniego.com/brink/"
 text = "White borders for Instagram, stories and TikTok, in the browser. Your photos never leave the device."
 topics = []
 
@@ -320,7 +320,7 @@ url = "https://doi.org/10.1016/j.neucom.2024.127874"
 title = "End-to-end Vision-based Autonomous Driving using Deep Learning"
 venue = "PhD thesis, Universidad Rey Juan Carlos"
 year = 2024
-url = "https://sergiopaniego.github.io/phd_thesis/"
+url = "https://sergiopaniego.com/phd_thesis/"
 
 [[research.papers]]
 title = "Behavior metrics: An open-source assessment tool for autonomous driving tasks"
