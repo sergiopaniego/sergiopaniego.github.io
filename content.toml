@@ -1,0 +1,359 @@
+# Everything on the site that is written by hand lives here.
+# Articles and talks come from data/*.json (scripts/fetch.py); this file adds topics,
+# picks and the sections that have no API.
+
+[site]
+name = "Sergio Paniego"
+url = "https://sergiopaniego.github.io"
+email = "sergiopaniegoblanco@gmail.com"
+work_email = "sergio.paniego@huggingface.co"
+description = "Machine Learning Engineer at Hugging Face, working on post-training with TRL and OpenEnv."
+intro = """Machine Learning Engineer at <a href="https://huggingface.co">Hugging Face</a>, working on post-training with <a href="https://github.com/huggingface/trl">TRL</a> and <a href="https://github.com/openenv/OpenEnv">OpenEnv</a>. I take what frontier labs do in post-training and turn it into recipes other people can run. PhD in AI, based in Madrid."""
+now = """Agentic RL: training models inside the harnesses and environments they will actually run in. I write up what I learn on the Hugging Face blog and teach it in the <a href="https://huggingface.co/learn/training-agents-course">Training Agents course</a>."""
+
+links = [
+  ["Hugging Face", "https://huggingface.co/sergiopaniego"],
+  ["GitHub", "https://github.com/sergiopaniego"],
+  ["X", "https://x.com/sergiopaniego"],
+  ["LinkedIn", "https://www.linkedin.com/in/sergio-paniego-blanco"],
+  ["Scholar", "https://scholar.google.com/citations?user=e5E1i-AAAAAJ"],
+]
+
+# ---------------------------------------------------------------------------
+# Topics. Shared by articles, talks and projects; each gets a page at /topics/<id>/.
+
+[[topics]]
+id = "frontier-labs"
+name = "How frontier labs train"
+blurb = "Reading the technical reports of frontier models and explaining which post-training methods they use, then how to run them with open tools."
+
+[[topics]]
+id = "experiments"
+name = "Training experiments"
+blurb = "Small, end-to-end training runs on environments built for the occasion, each with the code and the numbers."
+
+[[topics]]
+id = "rl-environments"
+name = "RL environments and agents"
+blurb = "Environments, harnesses and sandboxes: what a model needs around it to be trained as an agent."
+
+[[topics]]
+id = "trl"
+name = "TRL and training infrastructure"
+blurb = "Features I have worked on in TRL, and what it takes to make training fast."
+
+[[topics]]
+id = "vision"
+name = "Vision and multimodal"
+blurb = "Vision language models: fine-tuning, alignment, GUI agents and data pipelines."
+
+[[topics]]
+id = "launches"
+name = "Model launches"
+blurb = "Launch posts written with the teams releasing open models on the Hub."
+
+# Which articles go under which topic (slug = the last part of the article URL).
+[article_topics]
+"agentic-rl-2026" = ["frontier-labs"]
+"distillation-2026" = ["frontier-labs"]
+"rl-environments-2026" = ["frontier-labs", "rl-environments"]
+"mopd-trl" = ["frontier-labs", "trl"]
+"async-rl-training-landscape" = ["frontier-labs", "trl"]
+"brief-history-of-distillation-in-ai" = ["frontier-labs"]
+"rl-environments-story" = ["rl-environments"]
+"train-to-paint-with-code" = ["experiments"]
+"pelican-env-openenv" = ["experiments"]
+"self-play-poker-trl" = ["experiments"]
+"bringing-carla-to-openenv-trl" = ["experiments", "rl-environments"]
+"trl-openenv-harness-training" = ["experiments", "rl-environments"]
+"trl-colab-cli" = ["experiments"]
+"grpo-with-trl-ifstruct" = ["experiments"]
+"rl-environments" = ["rl-environments"]
+"openenv-agentic-rl" = ["rl-environments"]
+"harness-adapters-at-scale" = ["rl-environments"]
+"agent-glossary" = ["rl-environments"]
+"trl-v1" = ["trl"]
+"cb-trl-grpo" = ["trl"]
+"asyncgrpo-lora-hfjobs" = ["trl"]
+"delta-weight-sync" = ["trl"]
+"torch-profiler" = ["trl"]
+"torch-mlp-fusion" = ["trl"]
+"torch-attention-profile" = ["trl"]
+"vlms-2025" = ["vision"]
+"trl-vlm-alignment" = ["vision", "trl"]
+"smol2operator" = ["vision"]
+"nanovlm" = ["vision"]
+"mmdp" = ["vision"]
+"gemma4" = ["launches"]
+"gemma3n" = ["launches", "vision"]
+"embeddinggemma" = ["launches"]
+"llama-guard-4" = ["launches"]
+"moe-transformers" = ["launches"]
+"tokenizers" = ["launches"]
+"faster-transformers" = ["launches"]
+"llm-course" = []
+
+# New articles that are not in the list above get topics from these words in the title
+# (case-insensitive), so they never appear untagged. The weekly update says which ones did.
+[topic_keywords]
+"frontier|technical report|distillation" = ["frontier-labs"]
+"environment|harness|agent|sandbox|OpenEnv" = ["rl-environments"]
+"TRL|GRPO|trainer|profil|kernel" = ["trl"]
+"vision|VLM|multimodal|image" = ["vision"]
+"is here|welcome .* to|release" = ["launches"]
+
+# Thumbnails for articles whose own one is missing.
+[article_thumbs]
+"bringing-carla-to-openenv-trl" = "/static/projects/carla.jpg"
+
+# Talks: first matching pattern (case-insensitive, matched against the title) wins.
+[talk_topics]
+"RL Environments|harness|Trajectories|Train the agent" = ["rl-environments"]
+"TRL|Fine-tuning|Fine tuning|Post-entrenamiento" = ["trl"]
+"Multimodal" = ["vision"]
+
+# ---------------------------------------------------------------------------
+# Home
+
+# Three fixed picks at the top of the home page.
+[[start_here]]
+title = "How frontier labs train, in 2026"
+text = "A series reading frontier technical reports: outcome RL, distillation, sandboxes per rollout, merging RL experts."
+url = "/topics/frontier-labs/"
+image = "from-article:agentic-rl-2026"
+
+[[start_here]]
+title = "Training a coding model to paint watercolours"
+text = "A model writes code that paints, a judge scores the painting, and GRPO does the rest."
+url = "https://huggingface.co/blog/train-to-paint-with-code"
+image = "from-article:train-to-paint-with-code"
+
+[[start_here]]
+title = "The Training Agents course"
+text = "SFT, distillation and RL on a coding agent, free on Hugging Face Learn. Grew out of my livestreams."
+url = "https://huggingface.co/learn/training-agents-course"
+image = "https://cdn-thumbnails.huggingface.co/social-thumbnails/learn/training-agents-course/unit0/introduction.png"
+
+# ---------------------------------------------------------------------------
+# Teaching
+
+[teaching]
+course_title = "Training Agents"
+course_url = "https://huggingface.co/learn/training-agents-course"
+course_text = "A free course on how language models are post-trained (supervised fine-tuning, distillation and reinforcement learning), using a coding agent as the running example. All eight units are out."
+playlist = "https://www.youtube.com/playlist?list=PLo2EIpI_JMQvQZm-kVlz4wY1vWF0LBcf5"
+
+# Livestreams come from the YouTube playlist (data/lives.json). A video shows up here only once it
+# has an entry below, keyed by its id; the weekly update lists new videos that still need one.
+# hide = true keeps a video of the playlist off the site.
+[teaching.lives.rNgUoH7Wbv8]
+title = "SFT on agent traces"
+topics = ["trl"]
+
+[teaching.lives.GZT_oNQnLV4]
+title = "Distillation: off-policy, on-policy and self-distillation"
+topics = ["trl"]
+
+[teaching.lives.ztdTed5egrM]
+title = "Reinforcement learning with GRPO"
+topics = ["trl"]
+
+[teaching.lives.nJV3yUuz6DU]
+title = "From reward functions to environments, with Adithya S Kolavi"
+topics = ["rl-environments"]
+
+[teaching.lives.CKFUx7COIwQ]
+title = "Training Agents IRL: four talks and a panel on post-training agents"
+meta = "In person, Training Agents"
+topics = ["rl-environments"]
+
+[teaching.lives.cixmqTsi2A4]
+hide = true
+
+[teaching.lives.UxMZfbWI3LY]
+hide = true
+
+[[teaching.resources]]
+title = "TRL examples and notebooks"
+url = "https://github.com/huggingface/trl/tree/main/examples"
+text = "Many of the runnable examples in TRL, including free Colab notebooks for SFT, GRPO, QLoRA and vision models."
+
+[[teaching.resources]]
+title = "Hugging Face Cookbook"
+url = "https://huggingface.co/learn/cookbook"
+text = "Ten recipes on fine-tuning vision language models, multimodal RAG and agents."
+
+[[teaching.resources]]
+title = "Hugging Face courses"
+url = "https://huggingface.co/learn"
+text = "Contributions to the Agents course, the LLM course and the Computer Vision course."
+
+[teaching.earlier]
+text = "Before Hugging Face I taught AI and Python courses at universities, business schools and companies (2022-2024), supervised a master thesis on end-to-end autonomous driving and reviewed for Expert Systems and WAF."
+
+# ---------------------------------------------------------------------------
+# Projects
+
+[[projects]]
+group = "FineEnvs"
+title = "FineEnvs"
+image = "/static/projects/fineenvs.jpg"
+url = "https://huggingface.co/FineEnvs"
+text = "Open RL environment recipes, each with an environment, a training run and every artifact, reproducible from one repo. Led and mostly built by Adithya S Kolavi, with my help."
+topics = ["rl-environments", "experiments"]
+
+[[projects]]
+group = "FineEnvs"
+title = "Watercolour"
+image = "from-article:train-to-paint-with-code"
+url = "https://huggingface.co/blog/train-to-paint-with-code"
+text = "A model learns to paint by writing p5.brush sketches, rewarded by taste."
+topics = ["experiments"]
+
+[[projects]]
+group = "FineEnvs"
+title = "SmolDataEnvs"
+image = "/static/projects/smoldataenvs.jpg"
+url = "https://huggingface.co/datasets/FineEnvs/SmolDataEnvs"
+text = "5.5K+ verified data-analysis tasks graded without an LLM judge, plus SFT traces. By Adithya S Kolavi, with my help."
+topics = ["rl-environments"]
+
+[[projects]]
+group = "FineEnvs"
+title = "Multi-harness RL"
+image = "/static/projects/multi-harness.jpg"
+url = "https://huggingface.co/spaces/FineEnvs/multi-harness-rl"
+text = "One small model trained with GRPO inside unmodified coding agents. By Adithya S Kolavi, with my help."
+topics = ["rl-environments"]
+
+[[projects]]
+group = "OpenEnv environments"
+title = "CARLA"
+image = "/static/projects/carla.jpg"
+url = "https://github.com/openenv/OpenEnv/tree/main/envs/carla_env"
+text = "Autonomous driving in the CARLA simulator, with ethical decision benchmarks, trainable from TRL."
+topics = ["rl-environments", "experiments"]
+
+[[projects]]
+group = "OpenEnv environments"
+title = "Pelican SVG"
+image = "from-article:pelican-env-openenv"
+url = "https://github.com/openenv/OpenEnv/tree/main/envs/pelican_svg_env"
+text = "Blind SVG drawing, scored in three layers. A training target for Simon Willison's pelican benchmark."
+topics = ["rl-environments", "experiments"]
+
+[[projects]]
+group = "OpenEnv environments"
+title = "Data analysis"
+image = "/static/projects/data-analysis.jpg"
+url = "https://github.com/openenv/OpenEnv/tree/main/envs/data_analysis_env"
+text = "Answer questions about real data files from a sandboxed Python session."
+topics = ["rl-environments"]
+
+[[projects]]
+group = "Training recipes in TRL"
+title = "Wordle with GRPO"
+image = "/static/projects/wordle.jpg"
+url = "https://github.com/huggingface/trl/tree/main/examples/grpo_wordle"
+text = "SFT then GRPO on an OpenEnv Wordle environment: from 0 to 19 games won out of 30, for about $6."
+topics = ["experiments", "trl"]
+
+[[projects]]
+group = "Training recipes in TRL"
+title = "SFT on agent traces"
+image = "/static/projects/sft-agent-traces.jpg"
+url = "https://github.com/huggingface/trl/tree/main/examples/sft_agent_traces"
+text = "Fine-tune a small model on the traces of a coding agent."
+topics = ["trl", "rl-environments"]
+
+[[projects]]
+group = "Training recipes in TRL"
+title = "CARLA with a vision language model"
+image = "/static/projects/carla-vlm.jpg"
+url = "https://github.com/huggingface/trl/tree/main/examples/grpo_carla"
+text = "GRPO for a vision language model that sees a camera image of the driving scene after each action."
+topics = ["vision", "experiments"]
+
+[[projects]]
+group = "Training recipes in TRL"
+title = "Continuous batching for GRPO"
+image = "from-article:cb-trl-grpo"
+url = "https://github.com/huggingface/trl/tree/main/examples/grpo_continuous_batching"
+text = "GRPO generating with the transformers continuous batching engine instead of plain generate()."
+topics = ["trl"]
+
+[[projects]]
+group = "Demos"
+title = "VLM object understanding"
+image = "/static/projects/vlm-object-understanding.jpg"
+url = "https://huggingface.co/spaces/sergiopaniego/vlm_object_understanding"
+text = "Detection, grounding, keypoints and counting from text prompts, with Qwen3-VL and Moondream 3 side by side."
+topics = ["vision"]
+
+[[projects]]
+group = "Demos"
+title = "Brink"
+image = "/static/projects/brink.jpg"
+url = "https://sergiopaniego.github.io/brink/"
+text = "White borders for Instagram, stories and TikTok, in the browser. Your photos never leave the device."
+topics = []
+
+# ---------------------------------------------------------------------------
+# Research
+
+[research]
+text = """PhD in AI from Universidad Rey Juan Carlos (cum laude), on end-to-end vision-based autonomous driving, with the <a href="https://jderobot.github.io/">JdeRobot</a> robotics organisation. MSc in AI from Universidad Politécnica de Madrid (José Cuena award), and a dual degree in Computer and Software Engineering from URJC."""
+
+[[research.papers]]
+title = "Enhancing end-to-end control in autonomous driving through kinematic-infused and visual memory imitation learning"
+venue = "Neurocomputing"
+year = 2024
+url = "https://doi.org/10.1016/j.neucom.2024.128161"
+
+[[research.papers]]
+title = "Autonomous Driving in Traffic with End-to-End Vision-based Deep Learning"
+venue = "Neurocomputing"
+year = 2024
+url = "https://doi.org/10.1016/j.neucom.2024.127874"
+
+[[research.papers]]
+title = "End-to-end Vision-based Autonomous Driving using Deep Learning"
+venue = "PhD thesis, Universidad Rey Juan Carlos"
+year = 2024
+url = "https://sergiopaniego.github.io/phd_thesis/"
+
+[[research.papers]]
+title = "Behavior metrics: An open-source assessment tool for autonomous driving tasks"
+venue = "SoftwareX"
+year = 2024
+url = "https://doi.org/10.1016/j.softx.2024.101702"
+
+[[research.papers]]
+title = "Model Optimization in Deep Learning Based Robot Control for Autonomous Driving"
+venue = "IEEE Robotics and Automation Letters"
+year = 2024
+url = "https://doi.org/10.1109/LRA.2023.3336244"
+
+[[research.papers]]
+title = "RL-Studio: A Tool for Reinforcement Learning Methods in Robotics"
+venue = "ROBOT 2022, Fifth Iberian Robotics Conference"
+year = 2023
+url = "https://link.springer.com/chapter/10.1007/978-3-031-21062-4_41"
+
+[[research.papers]]
+title = "Memory based neural networks for end-to-end autonomous driving"
+venue = "arXiv"
+year = 2022
+url = "https://arxiv.org/abs/2205.12124"
+
+[[research.papers]]
+title = "Open Source Assessment of Deep Learning Visual Object Detection"
+venue = "Sensors"
+year = 2022
+url = "https://www.mdpi.com/1424-8220/22/12/4575"
+
+[[research.papers]]
+title = "Robust Real-Time Traffic Surveillance with Deep Learning"
+venue = "Computational Intelligence and Neuroscience"
+year = 2021
+url = "https://www.hindawi.com/journals/cin/2021/4632353/"

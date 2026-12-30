@@ -1,0 +1,344 @@
+[
+ {
+  "slug": "self-play-poker-trl",
+  "title": "What a model learns from playing poker against itself",
+  "date": "2026-12-23",
+  "url": "https://huggingface.co/blog/sergiopaniego/self-play-poker-trl",
+  "thumb": "/static/thumbs/article-self-play-poker-trl.jpg",
+  "own": true,
+  "upvotes": 2
+ },
+ {
+  "slug": "harness-adapters-at-scale",
+  "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+  "date": "2026-11-20",
+  "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+  "thumb": "/static/thumbs/article-harness-adapters-at-scale.jpg",
+  "own": false,
+  "upvotes": 247
+ },
+ {
+  "slug": "mopd-trl",
+  "title": "MOPD: how frontier labs merge RL experts into one model and how to do it using TRL",
+  "date": "2026-11-03",
+  "url": "https://huggingface.co/blog/sergiopaniego/mopd-trl",
+  "thumb": "/static/thumbs/article-mopd-trl.jpg",
+  "own": true,
+  "upvotes": 30
+ },
+ {
+  "slug": "rl-environments",
+  "title": "Welcome RL Environments to the hub",
+  "date": "2026-09-28",
+  "url": "https://huggingface.co/blog/rl-environments",
+  "thumb": "/static/thumbs/article-rl-environments.jpg",
+  "own": false,
+  "upvotes": 50
+ },
+ {
+  "slug": "rl-environments-2026",
+  "title": "One sandbox per rollout, or how labs run RL for agents in 2026",
+  "date": "2026-09-11",
+  "url": "https://huggingface.co/blog/sergiopaniego/rl-environments-2026",
+  "thumb": "/static/thumbs/article-rl-environments-2026.jpg",
+  "own": true,
+  "upvotes": 19
+ },
+ {
+  "slug": "asyncgrpo-lora-hfjobs",
+  "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+  "date": "2026-09-10",
+  "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+  "thumb": "/static/thumbs/article-asyncgrpo-lora-hfjobs.jpg",
+  "own": false,
+  "upvotes": 57
+ },
+ {
+  "slug": "rl-environments-story",
+  "title": "Why RL environments work now (and could not in 2016)",
+  "date": "2026-09-07",
+  "url": "https://huggingface.co/blog/sergiopaniego/rl-environments-story",
+  "thumb": "/static/thumbs/article-rl-environments-story.jpg",
+  "own": true,
+  "upvotes": 1
+ },
+ {
+  "slug": "grpo-with-trl-ifstruct",
+  "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+  "date": "2026-09-03",
+  "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+  "thumb": "/static/thumbs/article-grpo-with-trl-ifstruct.jpg",
+  "own": false,
+  "upvotes": 163
+ },
+ {
+  "slug": "train-to-paint-with-code",
+  "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+  "date": "2026-09-03",
+  "url": "https://huggingface.co/blog/train-to-paint-with-code",
+  "thumb": "/static/thumbs/article-train-to-paint-with-code.jpg",
+  "own": true,
+  "upvotes": 89
+ },
+ {
+  "slug": "agentic-rl-2026",
+  "title": "How frontier models train on outcomes in 2026",
+  "date": "2026-08-10",
+  "url": "https://huggingface.co/blog/sergiopaniego/agentic-rl-2026",
+  "thumb": "/static/thumbs/article-agentic-rl-2026.jpg",
+  "own": true,
+  "upvotes": 8
+ },
+ {
+  "slug": "trl-openenv-harness-training",
+  "title": "Training a coding agent using the OpenCode harness in remote HF sandboxes with TRL and OpenEnv",
+  "date": "2026-08-05",
+  "url": "https://huggingface.co/blog/sergiopaniego/trl-openenv-harness-training",
+  "thumb": "/static/thumbs/article-trl-openenv-harness-training.jpg",
+  "own": true,
+  "upvotes": 33
+ },
+ {
+  "slug": "pelican-env-openenv",
+  "title": "Can you train a model on Simon Willison's deeply unscientific pelican benchmark?",
+  "date": "2026-07-30",
+  "url": "https://huggingface.co/blog/sergiopaniego/pelican-env-openenv",
+  "thumb": "/static/thumbs/article-pelican-env-openenv.jpg",
+  "own": true,
+  "upvotes": 2
+ },
+ {
+  "slug": "torch-attention-profile",
+  "title": "Profiling in PyTorch (Part 3): Attention is all you profile",
+  "date": "2026-07-10",
+  "url": "https://huggingface.co/blog/torch-attention-profile",
+  "thumb": "/static/thumbs/article-torch-attention-profile.jpg",
+  "own": false,
+  "upvotes": 55
+ },
+ {
+  "slug": "distillation-2026",
+  "title": "Distillation in 2026 (so far): which frontier models use it and how",
+  "date": "2026-07-08",
+  "url": "https://huggingface.co/blog/sergiopaniego/distillation-2026",
+  "thumb": "/static/thumbs/article-distillation-2026.jpg",
+  "own": true,
+  "upvotes": 27
+ },
+ {
+  "slug": "brief-history-of-distillation-in-ai",
+  "title": "A brief history of distillation in AI",
+  "date": "2026-07-03",
+  "url": "https://huggingface.co/blog/sergiopaniego/brief-history-of-distillation-in-ai",
+  "thumb": "/static/thumbs/article-brief-history-of-distillation-in-ai.jpg",
+  "own": true,
+  "upvotes": 5
+ },
+ {
+  "slug": "cb-trl-grpo",
+  "title": "Continuous batching for GRPO, now in TRL",
+  "date": "2026-06-19",
+  "url": "https://huggingface.co/blog/sergiopaniego/cb-trl-grpo",
+  "thumb": "/static/thumbs/article-cb-trl-grpo.jpg",
+  "own": true,
+  "upvotes": 8
+ },
+ {
+  "slug": "trl-colab-cli",
+  "title": "I fine-tuned a model for free from one prompt, with TRL and the Google Colab CLI",
+  "date": "2026-06-15",
+  "url": "https://huggingface.co/blog/sergiopaniego/trl-colab-cli",
+  "thumb": "/static/thumbs/article-trl-colab-cli.jpg",
+  "own": true,
+  "upvotes": 8
+ },
+ {
+  "slug": "torch-mlp-fusion",
+  "title": "Profiling in PyTorch (Part 2): From nn.Linear to a Fused MLP",
+  "date": "2026-06-11",
+  "url": "https://huggingface.co/blog/torch-mlp-fusion",
+  "thumb": "/static/thumbs/article-torch-mlp-fusion.jpg",
+  "own": false,
+  "upvotes": 64
+ },
+ {
+  "slug": "openenv-agentic-rl",
+  "title": "The Open Source Community is backing OpenEnv for Agentic RL",
+  "date": "2026-06-08",
+  "url": "https://huggingface.co/blog/openenv-agentic-rl",
+  "thumb": "/static/thumbs/article-openenv-agentic-rl.jpg",
+  "own": false,
+  "upvotes": 141
+ },
+ {
+  "slug": "torch-profiler",
+  "title": "Profiling in PyTorch (Part 1): A Beginner's Guide to torch.profiler",
+  "date": "2026-05-29",
+  "url": "https://huggingface.co/blog/torch-profiler",
+  "thumb": "/static/thumbs/article-torch-profiler.jpg",
+  "own": false,
+  "upvotes": 192
+ },
+ {
+  "slug": "delta-weight-sync",
+  "title": "Shipping a Trillion Parameters With a Hub Bucket: Delta Weight Sync in TRL",
+  "date": "2026-05-27",
+  "url": "https://huggingface.co/blog/delta-weight-sync",
+  "thumb": "/static/thumbs/article-delta-weight-sync.jpg",
+  "own": false,
+  "upvotes": 50
+ },
+ {
+  "slug": "agent-glossary",
+  "title": "Harness, Scaffold, and the AI Agent Terms Worth Getting Right",
+  "date": "2026-05-25",
+  "url": "https://huggingface.co/blog/agent-glossary",
+  "thumb": "/static/thumbs/article-agent-glossary.jpg",
+  "own": true,
+  "upvotes": 176
+ },
+ {
+  "slug": "gemma4",
+  "title": "Welcome Gemma 4: Frontier multimodal intelligence on device",
+  "date": "2026-04-02",
+  "url": "https://huggingface.co/blog/gemma4",
+  "thumb": "/static/thumbs/article-gemma4.jpg",
+  "own": false,
+  "upvotes": 932
+ },
+ {
+  "slug": "trl-v1",
+  "title": "TRL v1.0: Post-Training Library Built to Move with the Field",
+  "date": "2026-03-31",
+  "url": "https://huggingface.co/blog/trl-v1",
+  "thumb": "/static/thumbs/article-trl-v1.jpg",
+  "own": false,
+  "upvotes": 60
+ },
+ {
+  "slug": "async-rl-training-landscape",
+  "title": "Keep the Tokens Flowing: Lessons from 16 Open-Source RL Libraries",
+  "date": "2026-03-10",
+  "url": "https://huggingface.co/blog/async-rl-training-landscape",
+  "thumb": "/static/thumbs/article-async-rl-training-landscape.jpg",
+  "own": false,
+  "upvotes": 206
+ },
+ {
+  "slug": "bringing-carla-to-openenv-trl",
+  "title": "Bringing Autonomous Driving RL to OpenEnv and TRL",
+  "date": "2026-02-26",
+  "url": "https://huggingface.co/blog/sergiopaniego/bringing-carla-to-openenv-trl",
+  "thumb": "",
+  "own": true,
+  "upvotes": 22
+ },
+ {
+  "slug": "moe-transformers",
+  "title": "Mixture of Experts (MoEs) in Transformers",
+  "date": "2026-02-26",
+  "url": "https://huggingface.co/blog/moe-transformers",
+  "thumb": "/static/thumbs/article-moe-transformers.jpg",
+  "own": false,
+  "upvotes": 191
+ },
+ {
+  "slug": "tokenizers",
+  "title": "Tokenization in Transformers v5: Simpler, Clearer, and More Modular",
+  "date": "2025-12-18",
+  "url": "https://huggingface.co/blog/tokenizers",
+  "thumb": "/static/thumbs/article-tokenizers.jpg",
+  "own": false,
+  "upvotes": 129
+ },
+ {
+  "slug": "smol2operator",
+  "title": "Smol2Operator: Post-Training GUI Agents for Computer Use",
+  "date": "2025-09-23",
+  "url": "https://huggingface.co/blog/smol2operator",
+  "thumb": "/static/thumbs/article-smol2operator.jpg",
+  "own": false,
+  "upvotes": 138
+ },
+ {
+  "slug": "faster-transformers",
+  "title": "Tricks from OpenAI gpt-oss YOU 🫵 can use with transformers",
+  "date": "2025-09-11",
+  "url": "https://huggingface.co/blog/faster-transformers",
+  "thumb": "/static/thumbs/article-faster-transformers.jpg",
+  "own": false,
+  "upvotes": 192
+ },
+ {
+  "slug": "embeddinggemma",
+  "title": "Welcome EmbeddingGemma, Google's new efficient embedding model",
+  "date": "2025-09-04",
+  "url": "https://huggingface.co/blog/embeddinggemma",
+  "thumb": "/static/thumbs/article-embeddinggemma.jpg",
+  "own": false,
+  "upvotes": 284
+ },
+ {
+  "slug": "trl-vlm-alignment",
+  "title": "Vision Language Model Alignment in TRL ⚡️",
+  "date": "2025-08-07",
+  "url": "https://huggingface.co/blog/trl-vlm-alignment",
+  "thumb": "/static/thumbs/article-trl-vlm-alignment.jpg",
+  "own": true,
+  "upvotes": 115
+ },
+ {
+  "slug": "mmdp",
+  "title": "Efficient MultiModal Data Pipeline",
+  "date": "2025-07-08",
+  "url": "https://huggingface.co/blog/mmdp",
+  "thumb": "/static/thumbs/article-mmdp.jpg",
+  "own": false,
+  "upvotes": 76
+ },
+ {
+  "slug": "gemma3n",
+  "title": "Gemma 3n fully available in the open-source ecosystem!",
+  "date": "2025-06-26",
+  "url": "https://huggingface.co/blog/gemma3n",
+  "thumb": "/static/thumbs/article-gemma3n.jpg",
+  "own": false,
+  "upvotes": 123
+ },
+ {
+  "slug": "nanovlm",
+  "title": "nanoVLM: The simplest repository to train your VLM in pure PyTorch",
+  "date": "2025-05-21",
+  "url": "https://huggingface.co/blog/nanovlm",
+  "thumb": "/static/thumbs/article-nanovlm.jpg",
+  "own": false,
+  "upvotes": 270
+ },
+ {
+  "slug": "vlms-2025",
+  "title": "Vision Language Models (Better, faster, stronger)",
+  "date": "2025-05-12",
+  "url": "https://huggingface.co/blog/vlms-2025",
+  "thumb": "/static/thumbs/article-vlms-2025.jpg",
+  "own": false,
+  "upvotes": 618
+ },
+ {
+  "slug": "llama-guard-4",
+  "title": "Welcoming Llama Guard 4 on Hugging Face Hub",
+  "date": "2025-04-29",
+  "url": "https://huggingface.co/blog/llama-guard-4",
+  "thumb": "/static/thumbs/article-llama-guard-4.jpg",
+  "own": false,
+  "upvotes": 42
+ },
+ {
+  "slug": "llm-course",
+  "title": "The NLP Course is becoming the LLM Course",
+  "date": "2025-04-03",
+  "url": "https://huggingface.co/blog/llm-course",
+  "thumb": "/static/thumbs/article-llm-course.jpg",
+  "own": false,
+  "upvotes": 111
+ }
+]

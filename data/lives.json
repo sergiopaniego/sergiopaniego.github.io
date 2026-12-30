@@ -1,0 +1,51 @@
+[
+ {
+  "id": "CKFUx7COIwQ",
+  "title": "Workshop: Training Agents at the frontier of AI Industry",
+  "date": "2026-10-26",
+  "video": "https://www.youtube.com/watch?v=CKFUx7COIwQ",
+  "thumb": "/static/thumbs/live-CKFUx7COIwQ.jpg"
+ },
+ {
+  "id": "nJV3yUuz6DU",
+  "title": "Training Agents 4: From reward functions to environments.",
+  "date": "2026-09-11",
+  "video": "https://www.youtube.com/watch?v=nJV3yUuz6DU",
+  "thumb": "/static/thumbs/live-nJV3yUuz6DU.jpg"
+ },
+ {
+  "id": "ztdTed5egrM",
+  "title": "Training Agents 3: Reinforcement Learning",
+  "date": "2026-07-28",
+  "video": "https://www.youtube.com/watch?v=ztdTed5egrM",
+  "thumb": "/static/thumbs/live-ztdTed5egrM.jpg"
+ },
+ {
+  "id": "GZT_oNQnLV4",
+  "title": "Training Agents 2: Live tutorial on model distillation for training custom agents.",
+  "date": "2026-07-08",
+  "video": "https://www.youtube.com/watch?v=GZT_oNQnLV4",
+  "thumb": "/static/thumbs/live-GZT_oNQnLV4.jpg"
+ },
+ {
+  "id": "rNgUoH7Wbv8",
+  "title": "Training Agents: Live tutorial on how to fine-tune a coding agent for continual learning",
+  "date": "2026-06-22",
+  "video": "https://www.youtube.com/watch?v=rNgUoH7Wbv8",
+  "thumb": "/static/thumbs/live-rNgUoH7Wbv8.jpg"
+ },
+ {
+  "id": "cixmqTsi2A4",
+  "title": "RL for Agents Workshop - Deep Dive on Training Agents with RL and Open Source",
+  "date": "2026-04-22",
+  "video": "https://www.youtube.com/watch?v=cixmqTsi2A4",
+  "thumb": "/static/thumbs/live-cixmqTsi2A4.jpg"
+ },
+ {
+  "id": "UxMZfbWI3LY",
+  "title": "Agentic Evaluations Workshop - Deep Dive on the Future on Evals for Agents.",
+  "date": "2026-03-20",
+  "video": "https://www.youtube.com/watch?v=UxMZfbWI3LY",
+  "thumb": "/static/thumbs/live-UxMZfbWI3LY.jpg"
+ }
+]

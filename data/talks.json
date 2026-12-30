@@ -1,0 +1,232 @@
+[
+ {
+  "title": "Where Do RL Environments Come From? Turning Real Data into Tasks, Rewards and Training",
+  "with": "Adithya S Kolavi",
+  "date": "2026-12-10",
+  "event": "PyTorch Day Japan, Tokyo",
+  "video": "https://youtu.be/Z1DgD8g_Gz0",
+  "spanish": false,
+  "slides": "https://huggingface.co/spaces/FineEnvs/pytorch-day-japan-2026-slides",
+  "thumb": "/static/thumbs/talk-2026-dec-10-where-do-rl-environments-come-from-turning-real-.jpg"
+ },
+ {
+  "title": "Building AI in the open",
+  "with": "",
+  "date": "2026-10-28",
+  "event": "Universidad Carlos III, Leganés",
+  "video": "",
+  "spanish": false,
+  "slides": "https://huggingface.co/spaces/sergiopaniego/building-ai-in-the-open-slides",
+  "thumb": "/static/thumbs/talk-2026-oct-28-building-ai-in-the-open.jpg"
+ },
+ {
+  "title": "Train the agent, not just the model",
+  "with": "",
+  "date": "2026-10-21",
+  "event": "PyTorch Conference North America, San Jose",
+  "video": "https://youtu.be/_dfEEF27uC4",
+  "spanish": false,
+  "slides": "https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides",
+  "thumb": "/static/thumbs/talk-2026-oct-21-train-the-agent-not-just-the-model.jpg"
+ },
+ {
+  "title": "Train the agent, not just the model",
+  "with": "",
+  "date": "2026-10-14",
+  "event": "PyTorch Madrid, Madrid",
+  "video": "",
+  "spanish": false,
+  "slides": "https://huggingface.co/spaces/sergiopaniego/train-the-agent-slides-pytorch-madrid",
+  "thumb": ""
+ },
+ {
+  "title": "Training a coding agent through a harness you did not write",
+  "with": "",
+  "date": "2026-10-06",
+  "event": "Kernel Panic, AI Open Models Conference #01, Casa del Lector, Madrid",
+  "video": "",
+  "spanish": false,
+  "slides": "https://huggingface.co/spaces/FineEnvs/multi-harness-rl-slides",
+  "thumb": "/static/thumbs/talk-2026-oct-6-training-a-coding-agent-through-a-harness-you-did.jpg"
+ },
+ {
+  "title": "Training a coding agent through a harness you did not write",
+  "with": "",
+  "date": "2026-09-23",
+  "event": "Lisbon AI, Lisbon",
+  "video": "https://youtu.be/tjcQCnSk620",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1_1quMD_RdFQ-ghMTDru3Lpl5A4clweQEHtFC4e1mupQ",
+  "thumb": "/static/thumbs/talk-2026-sep-23-training-a-coding-agent-through-a-harness-you-di.jpg"
+ },
+ {
+  "title": "Train the agent, not just the model",
+  "with": "",
+  "date": "2026-07-06",
+  "event": "seLIA, I Jornada sobre Software Libre e Inteligencia Artificial Abierta, Universidad Rey Juan Carlos, Fuenlabrada",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1qrx3xYCdA7KjwfFFvpCwNFdVUK-QeiKYp-nUw2V0LOM",
+  "thumb": ""
+ },
+ {
+  "title": "Post-entrenamiento de LLMs",
+  "with": "",
+  "date": "2026-05-11",
+  "event": "HackathonSomosNLP 2026, Universidad Politécnica de Madrid, Madrid",
+  "video": "https://youtu.be/dWk4Rq-2esA",
+  "spanish": true,
+  "slides": "https://docs.google.com/presentation/d/1QLVit9Zx5YftB3ya2Dl9zBt3pqBVAJpM0nKz7aRzokE",
+  "thumb": "/static/thumbs/talk-2026-may-11-post-entrenamiento-de-llms.jpg"
+ },
+ {
+  "title": "Fine-tuning LLMs with TRL + OpenEnv",
+  "with": "",
+  "date": "2026-04-20",
+  "event": "Universidad Internacional de Valencia, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/11PP7mdTO23rOxJwBWoDfQ7FKwrnHoMJPz9A5-WJTEuc",
+  "thumb": ""
+ },
+ {
+  "title": "Hugging Face Hub",
+  "with": "",
+  "date": "2026-04-14",
+  "event": "Universidad Internacional de Valencia, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/14cTqWmmOvMk4mc2LAoYhM9erqBHPCsuoxiH4eVCHDYQ",
+  "thumb": ""
+ },
+ {
+  "title": "From Responses To Trajectories: Multi-Turn and Multi-Environment Reinforcement Learning",
+  "with": "Kashif Rasul",
+  "date": "2026-04-08",
+  "event": "PyTorch Conference Europe, Paris",
+  "video": "https://youtu.be/rPBeXFntJSU",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1FFxxzecOZZQoN8JBO-2tObc3fPiSS9uAvCZteAIbMfo",
+  "thumb": "/static/thumbs/talk-2026-apr-8-from-responses-to-trajectories-multi-turn-and-mul.jpg"
+ },
+ {
+  "title": "Fine-tuning LLMs with TRL + OpenEnv",
+  "with": "",
+  "date": "2026-03-26",
+  "event": "Universidad de León, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/11PP7mdTO23rOxJwBWoDfQ7FKwrnHoMJPz9A5-WJTEuc",
+  "thumb": ""
+ },
+ {
+  "title": "Fine-tuning de LLMs with TRL + OpenEnv and Agents in prod",
+  "with": "",
+  "date": "2026-03-18",
+  "event": "PyData Madrid, Madrid",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/14-GvfRuclhJ-CrUgO2hmMEvst-yp8KHCN68SxfWjyxM",
+  "thumb": ""
+ },
+ {
+  "title": "Fine-tuning LLMs and VLMs with open-source libraries",
+  "with": "",
+  "date": "2026-03-04",
+  "event": "Universidad Rey Juan Carlos, Móstoles",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/15mfCZN44NxiG984IatIZk0hph8lofm6XJcG9ubGM-8Q",
+  "thumb": ""
+ },
+ {
+  "title": "Intro to HF - Robotics",
+  "with": "",
+  "date": "2025-12-12",
+  "event": "Universidad Rey Juan Carlos, Fuenlabrada",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1d-wvSGizYvXypMIF5hs6cNYBbMGG2g23TPMVudDZKQw",
+  "thumb": ""
+ },
+ {
+  "title": "La alternativa abierta para el mundo de la IA",
+  "with": "",
+  "date": "2025-11-15",
+  "event": "Nerdearla, La Nave, Madrid",
+  "video": "https://youtu.be/tZdfVZrxYIs",
+  "spanish": true,
+  "slides": "https://docs.google.com/presentation/d/1t_BPDenAx015G5AvnkQHTGPkMVAqYP4wXbRsHAvlzJY",
+  "thumb": "/static/thumbs/talk-2025-nov-15-la-alternativa-abierta-para-el-mundo-de-la-ia.jpg"
+ },
+ {
+  "title": "Fine tuning with TRL",
+  "with": "",
+  "date": "2025-10-30",
+  "event": "Hugging Face office, Paris",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1luKsXiC5UeSxVfGAw3ifaLCORII6YCcBZzY0mQHDtdc",
+  "thumb": ""
+ },
+ {
+  "title": "Intro to AI Agents using smolagents",
+  "with": "",
+  "date": "2025-10-27",
+  "event": "California, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1G9abbVCcX57CFrRKCfO9KXqWI6Y9UcuW8nLUDaYf4g0",
+  "thumb": ""
+ },
+ {
+  "title": "Intro to HF",
+  "with": "",
+  "date": "2025-10-22",
+  "event": "Universidad Carlos III, Leganés",
+  "video": "https://youtu.be/a6Gfx5AOD4g",
+  "spanish": true,
+  "slides": "https://docs.google.com/presentation/d/1Q_TfgGIgHqjH9as70BURy3ddDvN3xa9I08IYF5QoELc",
+  "thumb": "/static/thumbs/talk-2025-oct-22-intro-to-hf.jpg"
+ },
+ {
+  "title": "Multimodality @ Hugging Face",
+  "with": "",
+  "date": "2025-09-26",
+  "event": "Google for Startups Campus, Madrid",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1SCsT7FMOP66UbEJ-AJ4LkG0AVOccs4LMEfsXm-YVA5U",
+  "thumb": ""
+ },
+ {
+  "title": "The Open Alternative for the AI world",
+  "with": "",
+  "date": "2025-06-13",
+  "event": "Abadía Tecnológica Tech Talks, Burgos",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1aNqfQtQAOz_1NeE3YZ4F5XAE8ftZwNoQ_I1YSH4NlmU",
+  "thumb": ""
+ },
+ {
+  "title": "AI Agents",
+  "with": "",
+  "date": "2025-05-07",
+  "event": "Universidad Internacional de Valencia, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1Kk3haRN51DtTYqndYuLJfEv9HAaxgZ0RI5BnPF7Mpz8",
+  "thumb": ""
+ },
+ {
+  "title": "Hugging Face Hub",
+  "with": "",
+  "date": "2025-05-05",
+  "event": "Universidad Internacional de Valencia, online",
+  "video": "",
+  "spanish": false,
+  "slides": "https://docs.google.com/presentation/d/1ZgYEgVqtkll9kj4az-_JG-sjFYHUvugucpjNLcY6ugw",
+  "thumb": ""
+ }
+]

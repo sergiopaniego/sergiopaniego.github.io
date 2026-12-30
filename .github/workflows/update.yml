@@ -1,0 +1,54 @@
+# Every Monday: fetch new articles, talks and livestreams, and open (or refresh) one pull request
+# with the changes and a list of what needs a decision. Merging it deploys the site.
+name: Weekly update
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Image tool for thumbnails
+        run: command -v convert || command -v magick || (sudo apt-get update && sudo apt-get install -y imagemagick)
+      - name: Fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cp -r data "$RUNNER_TEMP/data-before"
+          python3 scripts/fetch.py
+      - name: Check the build
+        run: |
+          python3 scripts/build.py
+          python3 scripts/check.py --offline
+          python3 scripts/check.py > "$RUNNER_TEMP/links.txt" || true  # broken external links go in the PR, they do not block it
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain data/ static/thumbs/)" ]; then echo "nothing new"; exit 0; fi
+          python3 scripts/report.py --since "$RUNNER_TEMP/data-before" > "$RUNNER_TEMP/body.md"
+          if grep -q FAIL "$RUNNER_TEMP/links.txt"; then
+            printf '\n\n## Broken links\n```\n%s\n```\n' "$(grep FAIL "$RUNNER_TEMP/links.txt")" >> "$RUNNER_TEMP/body.md"
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C data-update
+          git add data/ static/thumbs/
+          git commit -m "Weekly update of articles, talks and livestreams"
+          git push --force origin data-update
+          if gh pr view data-update --json state -q .state 2>/dev/null | grep -q OPEN; then
+            gh pr edit data-update --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --head data-update --title "Weekly update" --body-file "$RUNNER_TEMP/body.md"
+          fi
