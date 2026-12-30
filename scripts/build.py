@@ -214,6 +214,9 @@ def page(path, title, body, description=None, home=False):
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE["url"]}/static/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sergio Paniego, Machine Learning Engineer at Hugging Face">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@sergiopaniego">
 <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
