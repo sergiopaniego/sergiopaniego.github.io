@@ -305,6 +305,12 @@ topics = []
 text = """PhD in AI from Universidad Rey Juan Carlos (cum laude), on end-to-end vision-based autonomous driving, with the <a href="https://jderobot.github.io/">JdeRobot</a> robotics organisation. MSc in AI from Universidad Politécnica de Madrid (José Cuena award), and a dual degree in Computer and Software Engineering from URJC."""
 
 [[research.papers]]
+title = "Cross-dataset evaluation of visual semantic segmentation models for off-road autonomous driving"
+venue = "Expert Systems with Applications"
+year = 2026
+url = "https://doi.org/10.1016/j.eswa.2026.132656"
+
+[[research.papers]]
 title = "Enhancing end-to-end control in autonomous driving through kinematic-infused and visual memory imitation learning"
 venue = "Neurocomputing"
 year = 2024
